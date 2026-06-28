@@ -4,9 +4,6 @@
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/MRMOOKY11/LeetCode-Solutions?style=for-the-badge)
 
-# LeetCode-Solutions
-My C# solutions to LeetCode problems with clean code and complexity analysis.
-
 # LeetCode Solutions
 
 This repository contains my C# solutions to LeetCode problems.
